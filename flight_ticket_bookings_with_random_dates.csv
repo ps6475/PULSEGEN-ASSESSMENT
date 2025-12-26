@@ -1,0 +1,301 @@
+booking_id,airline_name,route,ticket_price,booking_status,payment_mode,booking_date,travel_date
+1,IndiGo,Bangalore–Chennai,11512,Confirmed,Credit Card,2023-11-24,2023-12-02
+2,IndiGo,Bangalore–Chennai,20370,Confirmed,Net Banking,2023-03-13,2023-04-30
+3,IndiGo,Mumbai–Bangalore,10123,Pending,UPI,2023-01-17,2023-01-19
+4,Emirates,Bangalore–Chennai,20356,Cancelled,Credit Card,2023-10-15,2023-10-28
+5,Vistara,Chennai–Delhi,7731,Pending,Net Banking,2023-08-18,2023-09-25
+6,Air India,Mumbai–Bangalore,13529,Confirmed,UPI,2023-06-24,2023-07-12
+7,Vistara,Hyderabad–Kolkata,22282,Cancelled,UPI,2023-07-14,2023-07-21
+8,IndiGo,Delhi–Dubai,5082,Pending,Debit Card,2023-08-24,2023-09-28
+9,Qatar Airways,Hyderabad–Kolkata,21418,Confirmed,UPI,2023-11-18,2023-12-28
+10,Air India,Hyderabad–Kolkata,5114,Confirmed,UPI,2023-01-24,2023-03-08
+11,SpiceJet,Bangalore–Chennai,14454,Confirmed,Debit Card,2023-07-14,2023-08-01
+12,Emirates,Hyderabad–Kolkata,24898,Pending,UPI,2023-07-01,2023-07-15
+13,Air India,Mumbai–Doha,10521,Confirmed,Net Banking,2023-11-08,2023-12-19
+14,Emirates,Bangalore–Chennai,20750,Confirmed,Debit Card,2023-07-14,2023-08-01
+15,Qatar Airways,Chennai–Delhi,12836,Cancelled,Debit Card,2023-01-29,2023-02-13
+16,Akasa Air,Bangalore–Chennai,12811,Confirmed,Net Banking,2023-02-03,2023-02-17
+17,Emirates,Delhi–Dubai,7181,Cancelled,Credit Card,2023-07-22,2023-09-17
+18,Akasa Air,Mumbai–Doha,11109,Pending,Net Banking,2023-05-07,2023-06-24
+19,Vistara,Mumbai–Bangalore,7032,Pending,Net Banking,2023-10-26,2023-11-21
+20,IndiGo,Chennai–Delhi,7508,Pending,Credit Card,2023-02-16,2023-04-06
+21,Akasa Air,Chennai–Delhi,15108,Cancelled,Net Banking,2023-12-15,2024-01-12
+22,Akasa Air,Chennai–Delhi,24791,Pending,UPI,2023-09-28,2023-10-15
+23,Akasa Air,Hyderabad–Kolkata,23503,Cancelled,UPI,2023-12-16,2024-02-11
+24,Air India,Delhi–Dubai,2606,Pending,Debit Card,2023-05-31,2023-06-28
+25,Air India,Mumbai–Doha,5986,Pending,Debit Card,2023-09-14,2023-11-02
+26,Akasa Air,Mumbai–Bangalore,7508,Cancelled,Credit Card,2023-11-24,2023-12-27
+27,Akasa Air,Chennai–Delhi,22126,Cancelled,Net Banking,2023-10-04,2023-11-23
+28,Vistara,Hyderabad–Kolkata,10346,Confirmed,Credit Card,2023-01-10,2023-01-18
+29,IndiGo,Bangalore–Chennai,18424,Confirmed,Credit Card,2023-10-18,2023-10-24
+30,SpiceJet,Mumbai–Doha,7910,Cancelled,Net Banking,2023-03-07,2023-04-19
+31,Akasa Air,Bangalore–Chennai,9091,Pending,Debit Card,2023-04-19,2023-06-18
+32,Emirates,Hyderabad–Kolkata,16855,Pending,Net Banking,2023-07-24,2023-09-05
+33,Air India,Chennai–Delhi,13578,Confirmed,Credit Card,2023-03-03,2023-03-19
+34,IndiGo,Chennai–Delhi,23179,Confirmed,Credit Card,2023-10-29,2023-11-13
+35,IndiGo,Hyderabad–Kolkata,4821,Pending,Credit Card,2023-02-04,2023-04-03
+36,SpiceJet,Mumbai–Bangalore,20169,Confirmed,Net Banking,2023-05-23,2023-07-05
+37,SpiceJet,Delhi–Dubai,8739,Confirmed,UPI,2023-05-05,2023-06-25
+38,Vistara,Delhi–Dubai,15970,Cancelled,UPI,2023-12-04,2024-01-01
+39,Emirates,Chennai–Delhi,4486,Cancelled,Debit Card,2023-12-11,2024-01-22
+40,Air India,Mumbai–Bangalore,20073,Cancelled,Credit Card,2023-02-25,2023-03-13
+41,Vistara,Delhi–Dubai,10685,Confirmed,Net Banking,2023-08-05,2023-08-17
+42,IndiGo,Bangalore–Chennai,20213,Confirmed,UPI,2023-10-09,2023-10-16
+43,SpiceJet,Delhi–Dubai,18273,Confirmed,Net Banking,2023-05-02,2023-05-13
+44,SpiceJet,Chennai–Delhi,15293,Cancelled,Net Banking,2023-01-31,2023-02-11
+45,Emirates,Bangalore–Chennai,20711,Pending,Net Banking,2023-05-27,2023-06-24
+46,Vistara,Mumbai–Bangalore,4416,Pending,UPI,2023-03-21,2023-04-03
+47,IndiGo,Mumbai–Doha,18123,Pending,Credit Card,2023-06-10,2023-06-14
+48,IndiGo,Mumbai–Bangalore,4745,Pending,UPI,2023-01-30,2023-03-04
+49,Air India,Delhi–Dubai,6428,Pending,Credit Card,2023-12-12,2024-02-06
+50,IndiGo,Mumbai–Doha,5186,Cancelled,Debit Card,2023-10-24,2023-12-02
+51,Emirates,Bangalore–Chennai,12795,Confirmed,Debit Card,2023-05-14,2023-05-28
+52,Emirates,Bangalore–Chennai,12330,Cancelled,Debit Card,2023-07-22,2023-07-31
+53,SpiceJet,Mumbai–Doha,20948,Confirmed,UPI,2023-02-07,2023-02-08
+54,Akasa Air,Hyderabad–Kolkata,6840,Cancelled,UPI,2023-10-03,2023-10-17
+55,Vistara,Mumbai–Bangalore,16858,Pending,Debit Card,2023-05-06,2023-05-30
+56,Emirates,Mumbai–Doha,2756,Pending,Debit Card,2023-11-10,2024-01-01
+57,Air India,Hyderabad–Kolkata,6282,Confirmed,Credit Card,2023-12-06,2023-12-13
+58,Akasa Air,Mumbai–Bangalore,13735,Confirmed,Debit Card,2023-05-20,2023-06-08
+59,Vistara,Chennai–Delhi,5524,Pending,Net Banking,2023-09-16,2023-10-18
+60,IndiGo,Hyderabad–Kolkata,6786,Pending,Debit Card,2023-05-22,2023-05-25
+61,SpiceJet,Mumbai–Doha,16514,Pending,UPI,2023-03-24,2023-05-11
+62,Emirates,Mumbai–Bangalore,20377,Confirmed,Debit Card,2023-02-27,2023-03-04
+63,Air India,Delhi–Dubai,6676,Confirmed,Debit Card,2023-10-26,2023-12-01
+64,Qatar Airways,Chennai–Delhi,14224,Confirmed,Credit Card,2023-07-06,2023-09-02
+65,Vistara,Mumbai–Doha,15816,Pending,Credit Card,2023-12-08,2023-12-15
+66,Air India,Mumbai–Bangalore,16010,Confirmed,Credit Card,2023-05-02,2023-06-27
+67,SpiceJet,Bangalore–Chennai,10631,Cancelled,Credit Card,2023-06-20,2023-08-10
+68,SpiceJet,Chennai–Delhi,17923,Confirmed,Credit Card,2023-12-26,2024-01-02
+69,Vistara,Mumbai–Bangalore,9804,Confirmed,Credit Card,2023-08-24,2023-09-16
+70,Vistara,Chennai–Delhi,11646,Cancelled,Net Banking,2023-07-24,2023-08-15
+71,Akasa Air,Hyderabad–Kolkata,3404,Confirmed,Debit Card,2023-12-14,2024-02-06
+72,Vistara,Chennai–Delhi,6052,Pending,Net Banking,2023-04-02,2023-05-10
+73,Qatar Airways,Hyderabad–Kolkata,16799,Pending,UPI,2023-06-26,2023-08-12
+74,Akasa Air,Mumbai–Bangalore,10846,Confirmed,Net Banking,2023-07-17,2023-09-13
+75,Qatar Airways,Mumbai–Doha,24475,Confirmed,Debit Card,2023-01-01,2023-02-04
+76,Emirates,Hyderabad–Kolkata,22919,Cancelled,UPI,2023-08-09,2023-08-14
+77,Vistara,Bangalore–Chennai,15882,Cancelled,Net Banking,2023-06-03,2023-07-06
+78,Akasa Air,Mumbai–Bangalore,8786,Cancelled,Net Banking,2023-12-23,2024-01-11
+79,Air India,Mumbai–Doha,21148,Cancelled,Net Banking,2023-12-13,2024-01-30
+80,IndiGo,Hyderabad–Kolkata,11901,Confirmed,Net Banking,2023-10-08,2023-12-01
+81,Emirates,Hyderabad–Kolkata,17736,Cancelled,Net Banking,2023-10-24,2023-12-02
+82,Akasa Air,Delhi–Dubai,8060,Pending,UPI,2023-12-12,2023-12-26
+83,Emirates,Bangalore–Chennai,22791,Cancelled,UPI,2023-05-26,2023-06-28
+84,Vistara,Mumbai–Bangalore,9025,Confirmed,UPI,2023-05-01,2023-06-14
+85,SpiceJet,Mumbai–Doha,4886,Cancelled,Net Banking,2023-01-24,2023-02-09
+86,Air India,Bangalore–Chennai,15082,Cancelled,Net Banking,2023-11-19,2023-12-26
+87,Emirates,Bangalore–Chennai,2681,Confirmed,Net Banking,2023-05-05,2023-05-15
+88,Qatar Airways,Bangalore–Chennai,19472,Cancelled,UPI,2023-04-23,2023-05-05
+89,Qatar Airways,Chennai–Delhi,17457,Confirmed,Net Banking,2023-10-13,2023-10-29
+90,Akasa Air,Mumbai–Doha,12897,Cancelled,Net Banking,2023-12-08,2024-01-11
+91,Air India,Bangalore–Chennai,18054,Cancelled,Debit Card,2023-10-08,2023-11-06
+92,Emirates,Hyderabad–Kolkata,19581,Cancelled,Credit Card,2023-05-07,2023-06-30
+93,IndiGo,Bangalore–Chennai,11862,Confirmed,Debit Card,2023-05-21,2023-06-19
+94,Akasa Air,Chennai–Delhi,7034,Confirmed,Credit Card,2023-06-21,2023-07-12
+95,Air India,Bangalore–Chennai,9510,Confirmed,Net Banking,2023-07-16,2023-08-30
+96,Akasa Air,Delhi–Dubai,16124,Confirmed,Credit Card,2023-07-28,2023-08-19
+97,Qatar Airways,Mumbai–Doha,3140,Pending,Net Banking,2023-08-04,2023-08-29
+98,Vistara,Hyderabad–Kolkata,15279,Cancelled,Credit Card,2023-09-02,2023-09-03
+99,Vistara,Delhi–Dubai,18413,Confirmed,Net Banking,2023-09-07,2023-09-22
+100,Emirates,Delhi–Dubai,7908,Cancelled,Credit Card,2023-06-22,2023-08-04
+101,IndiGo,Delhi–Dubai,21895,Pending,UPI,2023-11-15,2023-12-20
+102,SpiceJet,Mumbai–Bangalore,17628,Confirmed,UPI,2023-02-12,2023-03-26
+103,Vistara,Mumbai–Bangalore,17399,Cancelled,Debit Card,2023-05-14,2023-06-08
+104,Qatar Airways,Delhi–Dubai,10766,Confirmed,Net Banking,2023-07-14,2023-08-01
+105,Akasa Air,Chennai–Delhi,13967,Confirmed,UPI,2023-01-10,2023-02-27
+106,Qatar Airways,Chennai–Delhi,10602,Confirmed,UPI,2023-11-30,2023-12-03
+107,Air India,Mumbai–Bangalore,18017,Pending,UPI,2023-11-15,2023-11-25
+108,SpiceJet,Bangalore–Chennai,10896,Cancelled,Credit Card,2023-10-16,2023-10-30
+109,Emirates,Bangalore–Chennai,6253,Confirmed,Debit Card,2023-11-07,2023-12-16
+110,IndiGo,Hyderabad–Kolkata,21367,Pending,Net Banking,2023-02-25,2023-04-04
+111,Air India,Chennai–Delhi,21901,Pending,Credit Card,2023-07-23,2023-09-07
+112,Qatar Airways,Hyderabad–Kolkata,24921,Pending,UPI,2023-02-22,2023-04-08
+113,IndiGo,Hyderabad–Kolkata,19956,Cancelled,Debit Card,2023-10-17,2023-12-07
+114,Emirates,Hyderabad–Kolkata,2914,Cancelled,Net Banking,2023-02-05,2023-03-10
+115,Vistara,Bangalore–Chennai,17564,Pending,Credit Card,2023-02-24,2023-03-24
+116,Emirates,Mumbai–Doha,23814,Cancelled,Net Banking,2023-08-11,2023-08-23
+117,Qatar Airways,Bangalore–Chennai,21914,Cancelled,Debit Card,2023-08-27,2023-09-24
+118,IndiGo,Hyderabad–Kolkata,17271,Confirmed,Net Banking,2023-05-06,2023-06-29
+119,Emirates,Delhi–Dubai,13523,Confirmed,Net Banking,2023-10-19,2023-11-28
+120,SpiceJet,Mumbai–Bangalore,14126,Cancelled,Debit Card,2023-06-16,2023-06-28
+121,Akasa Air,Bangalore–Chennai,11552,Pending,UPI,2023-05-24,2023-07-20
+122,IndiGo,Mumbai–Bangalore,15817,Cancelled,Credit Card,2023-09-22,2023-10-05
+123,Emirates,Bangalore–Chennai,18583,Cancelled,UPI,2023-12-20,2024-01-20
+124,Air India,Delhi–Dubai,10472,Cancelled,Debit Card,2023-02-17,2023-03-08
+125,Akasa Air,Hyderabad–Kolkata,16442,Pending,Debit Card,2023-08-31,2023-10-06
+126,SpiceJet,Hyderabad–Kolkata,12547,Cancelled,Credit Card,2023-06-30,2023-08-14
+127,Air India,Hyderabad–Kolkata,6417,Pending,Credit Card,2023-03-03,2023-04-19
+128,Emirates,Delhi–Dubai,11560,Pending,Debit Card,2023-04-09,2023-04-23
+129,Air India,Hyderabad–Kolkata,9954,Cancelled,Credit Card,2023-02-21,2023-04-16
+130,Emirates,Mumbai–Doha,6647,Cancelled,UPI,2023-06-04,2023-06-05
+131,Vistara,Bangalore–Chennai,6637,Pending,Net Banking,2023-01-28,2023-03-05
+132,IndiGo,Mumbai–Doha,11817,Cancelled,Net Banking,2023-02-22,2023-04-19
+133,Air India,Chennai–Delhi,10773,Cancelled,UPI,2023-08-14,2023-09-05
+134,SpiceJet,Chennai–Delhi,21407,Pending,UPI,2023-02-03,2023-03-01
+135,Qatar Airways,Mumbai–Doha,12456,Confirmed,Credit Card,2023-03-19,2023-03-29
+136,Qatar Airways,Delhi–Dubai,22367,Pending,Credit Card,2023-03-02,2023-04-07
+137,SpiceJet,Delhi–Dubai,12243,Pending,Net Banking,2023-09-25,2023-10-20
+138,Akasa Air,Chennai–Delhi,22476,Pending,UPI,2023-06-06,2023-07-13
+139,Air India,Hyderabad–Kolkata,24140,Confirmed,Credit Card,2023-04-17,2023-05-28
+140,Akasa Air,Chennai–Delhi,7629,Confirmed,Net Banking,2023-05-03,2023-05-15
+141,Akasa Air,Delhi–Dubai,12043,Confirmed,Credit Card,2023-08-19,2023-10-03
+142,Vistara,Bangalore–Chennai,17377,Confirmed,Credit Card,2023-05-28,2023-07-13
+143,Qatar Airways,Bangalore–Chennai,21826,Pending,Credit Card,2023-05-16,2023-07-06
+144,Akasa Air,Mumbai–Bangalore,23721,Confirmed,Debit Card,2023-08-06,2023-08-14
+145,IndiGo,Mumbai–Bangalore,12579,Pending,Debit Card,2023-03-14,2023-03-19
+146,SpiceJet,Bangalore–Chennai,12464,Pending,Net Banking,2023-08-13,2023-08-21
+147,Akasa Air,Delhi–Dubai,16844,Confirmed,UPI,2023-05-20,2023-06-22
+148,Vistara,Mumbai–Doha,10704,Confirmed,UPI,2023-08-10,2023-09-27
+149,Qatar Airways,Mumbai–Doha,21738,Confirmed,Debit Card,2023-04-28,2023-06-11
+150,Qatar Airways,Mumbai–Bangalore,17917,Pending,Net Banking,2023-10-23,2023-10-26
+151,Akasa Air,Delhi–Dubai,23300,Cancelled,UPI,2023-05-23,2023-06-04
+152,SpiceJet,Hyderabad–Kolkata,13020,Pending,UPI,2023-08-29,2023-09-21
+153,SpiceJet,Bangalore–Chennai,18735,Cancelled,Net Banking,2023-03-24,2023-04-15
+154,SpiceJet,Chennai–Delhi,12806,Cancelled,Debit Card,2023-10-09,2023-10-12
+155,SpiceJet,Mumbai–Doha,2537,Pending,Net Banking,2023-03-01,2023-04-20
+156,Air India,Mumbai–Doha,14354,Pending,Net Banking,2023-07-31,2023-08-04
+157,Qatar Airways,Chennai–Delhi,9170,Cancelled,Credit Card,2023-11-17,2023-12-16
+158,Emirates,Delhi–Dubai,6478,Confirmed,Credit Card,2023-05-28,2023-06-26
+159,Vistara,Mumbai–Doha,2948,Pending,Net Banking,2023-12-30,2024-01-10
+160,Qatar Airways,Chennai–Delhi,17620,Confirmed,Credit Card,2023-02-17,2023-03-04
+161,Emirates,Hyderabad–Kolkata,19174,Pending,Debit Card,2023-09-13,2023-11-12
+162,SpiceJet,Delhi–Dubai,10486,Cancelled,Credit Card,2023-08-01,2023-09-24
+163,Akasa Air,Mumbai–Doha,6973,Confirmed,Debit Card,2023-07-16,2023-07-29
+164,Qatar Airways,Mumbai–Doha,11254,Confirmed,Debit Card,2023-08-01,2023-08-23
+165,Akasa Air,Mumbai–Doha,24124,Cancelled,Credit Card,2023-06-02,2023-07-26
+166,SpiceJet,Hyderabad–Kolkata,13393,Pending,Net Banking,2023-08-17,2023-09-21
+167,Vistara,Mumbai–Bangalore,10325,Pending,Net Banking,2023-08-22,2023-10-21
+168,Qatar Airways,Delhi–Dubai,3930,Cancelled,Net Banking,2023-04-30,2023-06-24
+169,Qatar Airways,Delhi–Dubai,15151,Pending,Credit Card,2023-12-28,2024-02-25
+170,Air India,Mumbai–Doha,21839,Cancelled,UPI,2023-09-11,2023-09-14
+171,Akasa Air,Delhi–Dubai,3002,Pending,Credit Card,2023-08-14,2023-08-21
+172,Emirates,Mumbai–Bangalore,4951,Cancelled,Debit Card,2023-07-29,2023-09-23
+173,Emirates,Delhi–Dubai,23793,Confirmed,Debit Card,2023-06-23,2023-08-02
+174,Akasa Air,Delhi–Dubai,12876,Pending,Net Banking,2023-12-12,2024-02-05
+175,Akasa Air,Chennai–Delhi,10192,Pending,Debit Card,2023-10-05,2023-10-08
+176,IndiGo,Delhi–Dubai,5725,Pending,UPI,2023-04-27,2023-06-14
+177,Emirates,Hyderabad–Kolkata,3448,Confirmed,Debit Card,2023-08-16,2023-08-27
+178,Vistara,Hyderabad–Kolkata,16612,Confirmed,Credit Card,2023-01-29,2023-02-17
+179,Akasa Air,Bangalore–Chennai,8400,Confirmed,Credit Card,2023-09-29,2023-10-26
+180,Qatar Airways,Delhi–Dubai,22806,Pending,Credit Card,2023-02-10,2023-03-22
+181,Akasa Air,Mumbai–Bangalore,10108,Cancelled,Debit Card,2023-09-12,2023-11-10
+182,Emirates,Chennai–Delhi,17745,Cancelled,Credit Card,2023-08-24,2023-09-10
+183,Vistara,Mumbai–Doha,12302,Pending,Net Banking,2023-02-07,2023-03-08
+184,SpiceJet,Hyderabad–Kolkata,9027,Cancelled,Net Banking,2023-12-20,2024-01-06
+185,SpiceJet,Mumbai–Doha,14262,Pending,Debit Card,2023-02-24,2023-03-12
+186,IndiGo,Bangalore–Chennai,15469,Cancelled,UPI,2023-12-25,2024-01-13
+187,Emirates,Bangalore–Chennai,4107,Pending,Net Banking,2023-10-17,2023-12-12
+188,Qatar Airways,Mumbai–Bangalore,22392,Cancelled,Credit Card,2023-05-27,2023-07-16
+189,Akasa Air,Hyderabad–Kolkata,24708,Pending,Credit Card,2023-11-22,2023-12-05
+190,Emirates,Bangalore–Chennai,3791,Cancelled,Net Banking,2023-11-18,2023-11-25
+191,Vistara,Bangalore–Chennai,6806,Confirmed,Debit Card,2023-01-18,2023-02-25
+192,SpiceJet,Mumbai–Bangalore,9079,Confirmed,Debit Card,2023-06-17,2023-08-04
+193,Vistara,Mumbai–Bangalore,10920,Cancelled,Debit Card,2023-09-29,2023-11-01
+194,IndiGo,Delhi–Dubai,4967,Confirmed,Credit Card,2023-06-23,2023-08-14
+195,Emirates,Delhi–Dubai,20762,Cancelled,UPI,2023-12-13,2024-01-29
+196,Vistara,Mumbai–Doha,6549,Cancelled,Debit Card,2023-07-22,2023-07-23
+197,Emirates,Hyderabad–Kolkata,21654,Cancelled,Debit Card,2023-12-11,2024-01-28
+198,Air India,Delhi–Dubai,3320,Pending,Debit Card,2023-02-25,2023-04-10
+199,Emirates,Chennai–Delhi,23320,Cancelled,Debit Card,2023-11-09,2023-11-24
+200,IndiGo,Mumbai–Bangalore,3985,Confirmed,Debit Card,2023-11-29,2023-12-26
+201,IndiGo,Mumbai–Bangalore,20114,Confirmed,Net Banking,2023-09-10,2023-09-18
+202,Emirates,Bangalore–Chennai,20201,Cancelled,Credit Card,2023-08-21,2023-09-14
+203,IndiGo,Delhi–Dubai,22673,Cancelled,Debit Card,2023-08-01,2023-09-12
+204,Vistara,Mumbai–Bangalore,17028,Cancelled,Credit Card,2023-01-17,2023-03-03
+205,Emirates,Hyderabad–Kolkata,20341,Pending,Debit Card,2023-07-05,2023-07-12
+206,Vistara,Mumbai–Bangalore,6502,Cancelled,UPI,2023-02-01,2023-02-27
+207,Emirates,Bangalore–Chennai,22067,Confirmed,UPI,2023-12-06,2023-12-20
+208,Air India,Mumbai–Doha,9224,Confirmed,Credit Card,2023-06-20,2023-07-06
+209,Qatar Airways,Mumbai–Bangalore,13266,Confirmed,UPI,2023-10-28,2023-11-11
+210,Air India,Mumbai–Bangalore,20201,Cancelled,Credit Card,2023-05-22,2023-07-16
+211,Qatar Airways,Chennai–Delhi,6818,Confirmed,Debit Card,2023-02-26,2023-04-10
+212,Vistara,Chennai–Delhi,8209,Cancelled,UPI,2023-05-02,2023-06-09
+213,SpiceJet,Mumbai–Doha,6224,Pending,UPI,2023-03-06,2023-04-23
+214,Qatar Airways,Hyderabad–Kolkata,19317,Pending,UPI,2023-09-01,2023-09-30
+215,Air India,Mumbai–Doha,3920,Pending,Debit Card,2023-08-20,2023-09-22
+216,IndiGo,Chennai–Delhi,18195,Cancelled,Net Banking,2023-08-23,2023-10-04
+217,SpiceJet,Bangalore–Chennai,17034,Confirmed,UPI,2023-12-18,2023-12-25
+218,Air India,Chennai–Delhi,6635,Cancelled,Debit Card,2023-06-14,2023-07-23
+219,Akasa Air,Hyderabad–Kolkata,17367,Pending,Net Banking,2023-07-15,2023-08-23
+220,Emirates,Chennai–Delhi,23953,Pending,Credit Card,2023-02-20,2023-04-12
+221,Air India,Delhi–Dubai,13606,Cancelled,Net Banking,2023-08-09,2023-09-07
+222,IndiGo,Hyderabad–Kolkata,16484,Cancelled,Debit Card,2023-08-01,2023-09-17
+223,Emirates,Delhi–Dubai,4699,Confirmed,UPI,2023-07-11,2023-07-21
+224,IndiGo,Bangalore–Chennai,14710,Confirmed,UPI,2023-02-17,2023-03-17
+225,Akasa Air,Hyderabad–Kolkata,24454,Confirmed,Net Banking,2023-10-28,2023-12-03
+226,Emirates,Delhi–Dubai,4185,Cancelled,Debit Card,2023-07-01,2023-08-26
+227,Akasa Air,Mumbai–Doha,9471,Confirmed,Net Banking,2023-06-30,2023-07-07
+228,IndiGo,Hyderabad–Kolkata,20727,Cancelled,UPI,2023-04-25,2023-06-19
+229,Air India,Delhi–Dubai,20881,Pending,UPI,2023-05-23,2023-06-29
+230,Emirates,Bangalore–Chennai,11263,Confirmed,Credit Card,2023-11-08,2024-01-07
+231,Qatar Airways,Hyderabad–Kolkata,13635,Cancelled,UPI,2023-05-20,2023-07-04
+232,Air India,Mumbai–Doha,24039,Cancelled,UPI,2023-04-03,2023-05-29
+233,Emirates,Chennai–Delhi,5506,Pending,Credit Card,2023-03-14,2023-05-01
+234,SpiceJet,Hyderabad–Kolkata,7657,Cancelled,Debit Card,2023-07-12,2023-08-08
+235,Akasa Air,Mumbai–Doha,5283,Confirmed,Credit Card,2023-06-16,2023-08-05
+236,Akasa Air,Chennai–Delhi,24584,Confirmed,Debit Card,2023-03-22,2023-05-10
+237,SpiceJet,Delhi–Dubai,22392,Cancelled,Net Banking,2023-08-15,2023-09-27
+238,Qatar Airways,Mumbai–Doha,6229,Cancelled,Net Banking,2023-05-20,2023-06-03
+239,Emirates,Bangalore–Chennai,21935,Cancelled,Debit Card,2023-02-26,2023-03-17
+240,SpiceJet,Mumbai–Doha,4295,Confirmed,Credit Card,2023-01-24,2023-02-08
+241,Qatar Airways,Mumbai–Bangalore,10872,Cancelled,Debit Card,2023-06-04,2023-06-18
+242,SpiceJet,Bangalore–Chennai,16611,Confirmed,Credit Card,2023-03-03,2023-03-04
+243,Emirates,Mumbai–Bangalore,18892,Pending,Debit Card,2023-07-14,2023-08-18
+244,Qatar Airways,Bangalore–Chennai,3886,Cancelled,UPI,2023-02-06,2023-03-04
+245,IndiGo,Hyderabad–Kolkata,21366,Cancelled,Net Banking,2023-08-24,2023-10-22
+246,SpiceJet,Hyderabad–Kolkata,6274,Cancelled,UPI,2023-12-30,2024-02-09
+247,Qatar Airways,Mumbai–Doha,17576,Pending,Debit Card,2023-06-16,2023-06-27
+248,Qatar Airways,Chennai–Delhi,10472,Cancelled,Net Banking,2023-02-15,2023-03-15
+249,SpiceJet,Hyderabad–Kolkata,13625,Confirmed,Debit Card,2023-09-26,2023-10-02
+250,Akasa Air,Bangalore–Chennai,6236,Pending,Credit Card,2023-03-28,2023-04-02
+251,Emirates,Bangalore–Chennai,7339,Confirmed,UPI,2023-06-28,2023-07-21
+252,Air India,Mumbai–Bangalore,22239,Confirmed,UPI,2023-03-16,2023-04-02
+253,Emirates,Delhi–Dubai,17702,Pending,Net Banking,2023-04-01,2023-05-21
+254,Akasa Air,Bangalore–Chennai,23317,Pending,Debit Card,2023-12-15,2024-02-13
+255,Air India,Delhi–Dubai,4737,Cancelled,Net Banking,2023-11-18,2023-12-09
+256,Qatar Airways,Hyderabad–Kolkata,21879,Confirmed,Debit Card,2023-11-20,2023-12-10
+257,Vistara,Delhi–Dubai,17308,Confirmed,UPI,2023-09-17,2023-09-22
+258,Vistara,Chennai–Delhi,23624,Confirmed,Net Banking,2023-07-08,2023-08-31
+259,Akasa Air,Bangalore–Chennai,3844,Cancelled,Credit Card,2023-08-25,2023-10-02
+260,SpiceJet,Mumbai–Doha,7443,Confirmed,Net Banking,2023-06-14,2023-07-23
+261,Qatar Airways,Hyderabad–Kolkata,5263,Pending,Credit Card,2023-02-22,2023-04-15
+262,Emirates,Delhi–Dubai,16898,Pending,Credit Card,2023-01-21,2023-02-06
+263,Vistara,Delhi–Dubai,15894,Cancelled,UPI,2023-07-06,2023-07-30
+264,Vistara,Chennai–Delhi,13303,Confirmed,Net Banking,2023-11-20,2024-01-01
+265,Emirates,Bangalore–Chennai,22249,Confirmed,Debit Card,2023-05-26,2023-06-12
+266,Emirates,Mumbai–Bangalore,13962,Cancelled,Net Banking,2023-02-11,2023-03-21
+267,Emirates,Chennai–Delhi,12644,Pending,Net Banking,2023-03-08,2023-04-16
+268,Vistara,Mumbai–Bangalore,24458,Pending,UPI,2023-11-26,2024-01-16
+269,SpiceJet,Mumbai–Doha,14356,Confirmed,Debit Card,2023-11-27,2024-01-09
+270,Air India,Hyderabad–Kolkata,18434,Confirmed,Credit Card,2023-06-08,2023-06-20
+271,IndiGo,Hyderabad–Kolkata,5814,Pending,UPI,2023-03-12,2023-03-22
+272,Qatar Airways,Mumbai–Doha,6794,Pending,Net Banking,2023-12-05,2023-12-27
+273,Air India,Bangalore–Chennai,22971,Confirmed,Net Banking,2023-03-20,2023-03-31
+274,Vistara,Bangalore–Chennai,10283,Cancelled,Debit Card,2023-01-23,2023-02-19
+275,Akasa Air,Mumbai–Bangalore,12640,Cancelled,Credit Card,2023-08-18,2023-09-02
+276,Akasa Air,Delhi–Dubai,17628,Cancelled,Net Banking,2023-07-08,2023-08-21
+277,SpiceJet,Mumbai–Bangalore,9043,Pending,Credit Card,2023-09-15,2023-10-19
+278,Emirates,Delhi–Dubai,14663,Pending,UPI,2023-05-09,2023-05-13
+279,Akasa Air,Chennai–Delhi,11840,Confirmed,Credit Card,2023-12-31,2024-02-24
+280,Akasa Air,Mumbai–Bangalore,16835,Confirmed,Credit Card,2023-05-20,2023-06-18
+281,Vistara,Chennai–Delhi,16095,Confirmed,Net Banking,2023-08-19,2023-10-15
+282,Air India,Delhi–Dubai,5174,Cancelled,Credit Card,2023-09-15,2023-10-09
+283,IndiGo,Bangalore–Chennai,23797,Cancelled,Credit Card,2023-01-15,2023-02-05
+284,Vistara,Delhi–Dubai,7047,Pending,Net Banking,2023-03-12,2023-03-15
+285,IndiGo,Chennai–Delhi,3122,Cancelled,Credit Card,2023-08-18,2023-09-27
+286,Emirates,Mumbai–Doha,19794,Cancelled,UPI,2023-03-18,2023-04-23
+287,Vistara,Chennai–Delhi,4064,Confirmed,Net Banking,2023-05-28,2023-06-13
+288,Akasa Air,Delhi–Dubai,4558,Confirmed,Net Banking,2023-11-24,2024-01-14
+289,IndiGo,Bangalore–Chennai,19387,Pending,Credit Card,2023-11-02,2023-12-07
+290,SpiceJet,Chennai–Delhi,22646,Cancelled,Credit Card,2023-03-15,2023-04-03
+291,Air India,Bangalore–Chennai,24396,Confirmed,Debit Card,2023-10-20,2023-11-16
+292,Akasa Air,Mumbai–Doha,19133,Pending,UPI,2023-02-04,2023-03-10
+293,SpiceJet,Chennai–Delhi,23329,Cancelled,Debit Card,2023-07-19,2023-09-13
+294,IndiGo,Hyderabad–Kolkata,4713,Cancelled,Credit Card,2023-05-10,2023-06-27
+295,IndiGo,Mumbai–Doha,13395,Confirmed,UPI,2023-12-03,2024-01-13
+296,Vistara,Bangalore–Chennai,8237,Pending,Net Banking,2023-06-30,2023-08-04
+297,Emirates,Mumbai–Bangalore,6918,Confirmed,Net Banking,2023-12-23,2024-01-23
+298,Air India,Chennai–Delhi,9036,Confirmed,Debit Card,2023-01-19,2023-02-07
+299,SpiceJet,Mumbai–Doha,18012,Cancelled,UPI,2023-06-08,2023-07-11
+300,Vistara,Hyderabad–Kolkata,4066,Pending,Debit Card,2023-11-28,2023-12-11
